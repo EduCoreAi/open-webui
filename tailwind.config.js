@@ -9,18 +9,18 @@ export default {
 		extend: {
 			colors: {
 				gray: {
-					50: 'var(--color-gray-50, #f9f9f9)',
-					100: 'var(--color-gray-100, #ececec)',
-					200: 'var(--color-gray-200, #e3e3e3)',
-					300: 'var(--color-gray-300, #cdcdcd)',
-					400: 'var(--color-gray-400, #b4b4b4)',
-					500: 'var(--color-gray-500, #9b9b9b)',
-					600: 'var(--color-gray-600, #676767)',
-					700: 'var(--color-gray-700, #4e4e4e)',
-					800: 'var(--color-gray-800, #333)',
-					850: 'var(--color-gray-850, #262626)',
-					900: 'var(--color-gray-900, #171717)',
-					950: 'var(--color-gray-950, #0d0d0d)'
+					50: 'var(--color-gray-50, #f8fafc)',
+					100: 'var(--color-gray-100, #e2e8f0)',
+					200: 'var(--color-gray-200, #cbd5e1)',
+					300: 'var(--color-gray-300, #94a3b8)',
+					400: 'var(--color-gray-400, #64748b)',
+					500: 'var(--color-gray-500, #475569)',
+					600: 'var(--color-gray-600, #334155)',
+					700: 'var(--color-gray-700, #1e293b)',
+					800: 'var(--color-gray-800, #2d3748)',
+					850: 'var(--color-gray-850, #1e293b)',
+					900: 'var(--color-gray-900, #0f172a)',
+					950: 'var(--color-gray-950, #020617)'
 				}
 			},
 			typography: {

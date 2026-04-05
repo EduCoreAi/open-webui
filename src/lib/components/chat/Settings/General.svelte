@@ -127,10 +127,10 @@
 		}
 
 		if (themeToApply === 'dark' && !_theme.includes('oled')) {
-			document.documentElement.style.setProperty('--color-gray-800', '#333');
-			document.documentElement.style.setProperty('--color-gray-850', '#262626');
-			document.documentElement.style.setProperty('--color-gray-900', '#171717');
-			document.documentElement.style.setProperty('--color-gray-950', '#0d0d0d');
+			document.documentElement.style.setProperty('--color-gray-800', '#2d3748');
+			document.documentElement.style.setProperty('--color-gray-850', '#1e293b');
+			document.documentElement.style.setProperty('--color-gray-900', '#0f172a');
+			document.documentElement.style.setProperty('--color-gray-950', '#020617');
 		}
 
 		themes
@@ -152,17 +152,17 @@
 					? 'dark'
 					: 'light';
 				console.log('Setting system meta theme color: ' + systemTheme);
-				metaThemeColor.setAttribute('content', systemTheme === 'light' ? '#ffffff' : '#171717');
+				metaThemeColor.setAttribute('content', systemTheme === 'light' ? '#ffffff' : '#0f172a');
 			} else {
 				console.log('Setting meta theme color: ' + _theme);
 				metaThemeColor.setAttribute(
 					'content',
 					_theme === 'dark'
-						? '#171717'
+						? '#0f172a'
 						: _theme === 'oled-dark'
-							? '#000000'
+							? '#010409'
 							: _theme === 'her'
-								? '#983724'
+								? '#c2662d'
 								: '#ffffff'
 				);
 			}
@@ -173,10 +173,10 @@
 		}
 
 		if (_theme.includes('oled')) {
-			document.documentElement.style.setProperty('--color-gray-800', '#101010');
-			document.documentElement.style.setProperty('--color-gray-850', '#050505');
-			document.documentElement.style.setProperty('--color-gray-900', '#000000');
-			document.documentElement.style.setProperty('--color-gray-950', '#000000');
+			document.documentElement.style.setProperty('--color-gray-800', '#0c1220');
+			document.documentElement.style.setProperty('--color-gray-850', '#060d1a');
+			document.documentElement.style.setProperty('--color-gray-900', '#010409');
+			document.documentElement.style.setProperty('--color-gray-950', '#010409');
 			document.documentElement.classList.add('dark');
 		}
 
@@ -206,13 +206,11 @@
 						placeholder={$i18n.t('Select a theme')}
 						on:change={() => themeChangeHandler(selectedTheme)}
 					>
-						<option value="system">⚙️ {$i18n.t('System')}</option>
-						<option value="dark">🌑 {$i18n.t('Dark')}</option>
-						<option value="oled-dark">🌃 {$i18n.t('OLED Dark')}</option>
-						<option value="light">☀️ {$i18n.t('Light')}</option>
-						<option value="her">🌷 Her</option>
-						<!-- <option value="rose-pine dark">🪻 {$i18n.t('Rosé Pine')}</option>
-						<option value="rose-pine-dawn light">🌷 {$i18n.t('Rosé Pine Dawn')}</option> -->
+						<option value="system">⚙️ {$i18n.t('Auto')}</option>
+						<option value="dark">🪨 {$i18n.t('Slate')}</option>
+						<option value="oled-dark">🌌 {$i18n.t('Midnight')}</option>
+						<option value="light">🦪 {$i18n.t('Pearl')}</option>
+						<option value="her">🌅 {$i18n.t('Sunset')}</option>
 					</select>
 				</div>
 			</div>
